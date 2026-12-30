@@ -1,0 +1,14 @@
+# PlatformIO build output (regenerable)
+.pio/
+**/.pio/
+
+# VS Code personal settings
+.vscode/
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local dataset captures (not published yet)
+dataset/
